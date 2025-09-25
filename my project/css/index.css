@@ -1,0 +1,92 @@
+ body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            padding-top: 70px;
+        }
+        body.dark-mode {
+            background-color: #333;
+            color: #f0f0f0;
+        }
+        .navbar {
+            background-color: #6f4e37;
+        }
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+        .hero-section {
+            background-color: #c0a080;
+            padding: 50px 20px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* --- CSS الخاص بشريط الصور المحدث (8 صور) --- */
+        .slider-container {
+            width: 100%;
+            overflow: hidden;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            height: 400px;
+        }
+        .slider {
+            display: flex;
+            width: 800%; /* 100% * 8 صور */
+            height: 100%;
+            position: relative;
+            animation: slide 40s linear infinite; /* زيادة مدة الأنيميشن */
+        }
+        .slider img {
+            width: 12.5%; /* 100% / 8 صور */
+            height: 100%;
+            object-fit: cover;
+        }
+        /* تعريف حركة الأنيميشن لـ 8 صور */
+        @keyframes slide {
+            0% { right: 0%; }
+            10% { right: 0%; }       /* الصورة 1 */
+            12.5% { right: 100%; }   /* الانتقال إلى 2 */
+            22.5% { right: 100%; }   /* الصورة 2 */
+            25% { right: 200%; }     /* الانتقال إلى 3 */
+            35% { right: 200%; }     /* الصورة 3 */
+            37.5% { right: 300%; }   /* الانتقال إلى 4 */
+            47.5% { right: 300%; }   /* الصورة 4 */
+            50% { right: 400%; }     /* الانتقال إلى 5 */
+            60% { right: 400%; }     /* الصورة 5 */
+            62.5% { right: 500%; }   /* الانتقال إلى 6 */
+            72.5% { right: 500%; }   /* الصورة 6 */
+            75% { right: 600%; }     /* الانتقال إلى 7 */
+            85% { right: 600%; }     /* الصورة 7 */
+            87.5% { right: 700%; }   /* الانتقال إلى 8 */
+            97.5% { right: 700%; }   /* الصورة 8 */
+            100% { right: 0%; }      /* العودة إلى 1 */
+        }
+        /* --- نهاية CSS شريط الصور --- */
+
+        .product-card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+        .price {
+            font-weight: bold;
+            color: #6f4e37;
+            margin: 10px 0;
+        }
+        footer {
+            background-color: #2c1f14;
+            color: white;
+            padding: 40px 0 20px;
+            margin-top: 40px;
+        }
+        footer a { color: #c0a080; text-decoration: none; }
+        footer a:hover { color: white; }
+        footer .social-links a { margin: 0 10px; color: white; font-size: 1.2rem; }

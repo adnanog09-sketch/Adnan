@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض صور قهوتي</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/gallery.css">
+
+</head>
+
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-coffee"></i> قهوتي</a>
+            <button id="themeButton" class="btn btn-light btn-sm"><i class="fas fa-moon"></i></button>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">عننا</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">القائمة</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">الصور</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>لحظات من قهوتي</h1>
+    </header>
+
+    <main class="container">
+        <div class="row text-center">
+            <div class="col-md-4">
+                <img src="./images/5.jpeg"
+                    alt="زبائن في المقهى" class="gallery-img">
+            </div>
+            <div class="col-md-4">
+                <img src="./images/15.jpg"
+                    alt="زبونة في المقهى" class="gallery-img">
+            </div>
+            <div class="col-md-4">
+                <img src="./images/14.jpg"
+                    alt="اجتماع عمل" class="gallery-img">
+            </div>
+        </div>
+    </main>
+
+    <!-- الفوتر المفصل -->
+    <footer class="text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>قهوتي</h5>
+                    <p>نسعى لتقديم أفضل تجربة قهوة لعملائنا.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>روابط سريعة</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">عننا</a></li>
+                        <li><a href="menu.html">قائمة الطعام</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>تابعنا على</h5>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr style="border-color: #555;">
+            <p>&copy; 2023 قهوتي. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/gallery.js"></script>
+    <!-- <script>
+        document.getElementById('themeButton').addEventListener('click', function() {
+            document.body.classList.toggle('dark-mode');
+        });
+    </script> -->
+</body>
+
+</html>

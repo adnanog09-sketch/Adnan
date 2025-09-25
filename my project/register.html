@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إنشاء حساب - قهوتي</title>
+  <link rel="stylesheet" href="./css/rerister.css">
+</head>
+
+<body>
+  <nav class="navbar">
+    <a href="index.html">قهوتي</a>
+    <button id="themeButton">🌙</button>
+  </nav>
+
+  <div class="container">
+    <h2>إنشاء حساب</h2>
+    <form action="index.html" method="get">
+      <label for="username">الاسم</label>
+      <input type="text" id="username" required>
+
+      <label for="email">البريد الإلكتروني</label>
+      <input type="email" id="email" required>
+
+      <label for="password">كلمة المرور</label>
+      <input type="password" id="password" required>
+
+      <label for="confirm">تأكيد كلمة المرور</label>
+      <input type="password" id="confirm" required>
+
+      <button type="submit">تسجيل</button>
+    </form>
+    <div class="footer">
+      لديك حساب؟ <a href="login.html">سجل الدخول</a>
+    </div>
+  </div>
+
+  <script src="./js/register.js"></script>
+  <!-- <script>
+    document.getElementById('themeButton').addEventListener('click', function () {
+      document.body.classList.toggle('dark-mode');
+    });
+  </script> -->
+</body>
+
+</html>
